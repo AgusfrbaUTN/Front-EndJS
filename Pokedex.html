@@ -2,9 +2,13 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pokédex - Guía Pokémon</title>
-    <link rel="stylesheet" href="Estilos.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="General.css">
+    <link rel="stylesheet" href="pokedex.css">
     <link rel="icon" href="Imagenes/Icono2.png" type="image/png">
+    <script src="charmander.js"></script>
 </head>
 
 <body class="pokedex-page">
@@ -12,21 +16,140 @@
     <header class="navbar">
         <div class="logo">Guía Pokémon</div>
         <nav class="menu-links">
-            <a href="Index.html">Inicio</a>
-            <a href="Pokedex.html" class="active">Pokédex</a>
-            <a href="Canciones.html">Openings</a>
-            <a href="Roms.html">ROMs</a>
-            <a href="Contacto.html">Contacto</a>
+            <ul>
+                <li><a href="Index.html">Inicio</a></li>
+                <li><a href="Pokedex.html">Pokédex</a></li>
+                <li><a href="Canciones.html">Openings</a></li>
+                <li><a href="Roms.html">ROMs</a></li>
+                <li><a href="Contacto.html">Contacto</a></li>
+            </ul>
         </nav>
     </header>
 
-    <main>
-        <h1>Parece que aún estamos en desarrollo de la seccion</h1> 
+    <main class="pokedex-main">
         
-        <div class="mantenimiento">
-            <img src="Imagenes/Pikachu en mantenimiento.jpg" width= "25%" alt="Pikachu en mantenimiento">
+     
+        <section class="pokedex-centro-wrapper" id="pokedex-wrapper">
+            
+            <h1 class="pokedex-titulo">Pokédex Nacional</h1>
+            <p class="pokedex-subtitulo">Tocá la Pokédex para iniciar el escáner</p>
+
+            <div class="pokedex-dispositivo" id="pokedex-dispositivo">
+                
+
+                <button type="button" id="btn-toggle-pokedex" class="pokedex-icono-btn" aria-label="Abrir o cerrar Pokédex">
+                    <div class="pokedex-tapa-superior">
+                        <span class="lente-principal"></span>
+                        <div class="mini-leds">
+                            <span class="led led-rojo"></span>
+                            <span class="led led-amarillo"></span>
+                            <span class="led led-verde"></span>
+                        </div>
+                    </div>
+                    <div class="pokedex-bisagra"></div>
+                    <div class="pokedex-cuerpo-inferior">
+                        <span class="pantalla-mini"></span>
+                        <span class="texto-tocar">ABRIR</span>
+                    </div>
+                </button>
+
+             
+                <form id="form-buscador" class="pokedex-buscador-alargado">
+                    <div class="campo-grupo campo-nombre">
+                        <input 
+                            type="text" 
+                            id="input-nombre" 
+                            placeholder="Nombre o N° (ej: Gengar)..." 
+                            autocomplete="off"
+                        >
+                    </div>
+
+                    <div class="campo-grupo">
+                        <select id="select-generacion" aria-label="Generación">
+                            <option value="todas">Gen: Todas</option>
+                            <option value="1">Gen I (Kanto)</option>
+                            <option value="2">Gen II (Johto)</option>
+                            <option value="3">Gen III (Hoenn)</option>
+                            <option value="4">Gen IV (Sinnoh)</option>
+                            <option value="5">Gen V (Teselia)</option>
+                            <option value="6">Gen VI (Kalos)</option>
+                            <option value="7">Gen VII (Alola)</option>
+                            <option value="8">Gen VIII (Galar)</option>
+                            <option value="9">Gen IX (Paldea)</option>
+                        </select>
+                    </div>
+
+                    <div class="campo-grupo">
+                        <select id="select-region" aria-label="Región">
+                            <option value="todas">Región: Todas</option>
+                            <option value="kanto">Kanto</option>
+                            <option value="johto">Johto</option>
+                            <option value="hoenn">Hoenn</option>
+                            <option value="sinnoh">Sinnoh</option>
+                            <option value="unova">Teselia</option>
+                            <option value="kalos">Kalos</option>
+                            <option value="alola">Alola</option>
+                            <option value="galar">Galar</option>
+                            <option value="paldea">Paldea</option>
+                        </select>
+                    </div>
+
+                    <div class="campo-grupo">
+                        <select id="select-tipo" aria-label="Tipo">
+                            <option value="todos">Tipo: Todos</option>
+                            <option value="normal">Normal</option>
+                            <option value="fire">Fuego</option>
+                            <option value="water">Agua</option>
+                            <option value="grass">Planta</option>
+                            <option value="electric">Eléctrico</option>
+                            <option value="ice">Hielo</option>
+                            <option value="fighting">Lucha</option>
+                            <option value="poison">Veneno</option>
+                            <option value="ground">Tierra</option>
+                            <option value="flying">Volador</option>
+                            <option value="psychic">Psíquico</option>
+                            <option value="bug">Bicho</option>
+                            <option value="rock">Roca</option>
+                            <option value="ghost">Fantasma</option>
+                            <option value="dragon">Dragón</option>
+                            <option value="dark">Siniestro</option>
+                            <option value="steel">Acero</option>
+                            <option value="fairy">Hada</option>
+                        </select>
+                    </div>
+
+                    <div class="pokedex-acciones">
+                        <button type="submit" id="btn-buscar" class="btn-pokedex btn-buscar">Buscar</button>
+                        <button type="button" id="btn-limpiar" class="btn-pokedex btn-limpiar" title="Limpiar filtros">✖</button>
+                        <button type="button" id="btn-favoritos" class="btn-pokedex btn-fav" title="Ver favoritos">★</button>
+                    </div>
+                </form>
+
+            </div>
+
+          
+            <div id="mensaje-estado" class="pokedex-estado oculto"></div>
+        </section>
+
+        <section id="contenedor-pokemones" class="pokedex-grilla"></section>
+
+        <div id="modal-detalle" class="pokedex-modal oculto">
+            <div class="modal-contenido">
+                <button type="button" id="btn-cerrar-modal" class="btn-cerrar">✖</button>
+                <div id="detalle-pokemon-info"></div>
+                <div class="evolucion-bloque">
+                    <h3>Línea Evolutiva</h3>
+                    <div id="contenedor-evoluciones" class="cadena-evolutiva"></div>
+                </div>
+            </div>
         </div>
+
     </main>
 
+    <footer class="footer-roms">
+        <p>© 2026 Guía Pokémon - Proyecto Front-End</p>
+    </footer>
+
+    <script src="pokedex.js"></script>
 </body>
 </html>

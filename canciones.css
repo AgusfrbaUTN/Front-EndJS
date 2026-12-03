@@ -1,0 +1,319 @@
+
+body.Canciones-page {
+    background-image: url('Imagenes/Op.gif');
+}
+
+.presentacion-openings {
+    text-align: center;
+    padding: 120px 20px 0 20px;
+}
+
+body.Canciones-page h1.titulo-openings {
+    font-size: clamp(1.8rem, 3.8vw, 3.3rem);
+    line-height: 1.35;
+    margin: 0 auto 18px auto;
+    color: #f5d033;
+    text-transform: uppercase;
+    text-shadow:
+        -3px -3px 0 #1d4ed8,
+         3px -3px 0 #1d4ed8,
+        -3px  3px 0 #1d4ed8,
+         3px  3px 0 #1d4ed8,
+         6px  6px 0 #000000;
+}
+
+.subtitulo-openings {
+    color: #ffffff;
+    font-size: 0.78rem;
+    line-height: 1.6;
+    margin: 0 auto 30px auto;
+    max-width: 850px;
+    text-shadow: 2px 2px 0 #000;
+}
+
+
+
+/* FILTROS Y PAGINACIÓN COMPARTIDOS*/
+
+
+
+.filtros-noticias {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    max-width: 1100px;
+    margin: 0 auto 35px auto;
+    padding: 0 20px;
+}
+
+.btn-filtro {
+    font-family: 'Press Start 2P', cursive, sans-serif;
+    font-size: 0.7rem;
+    background-color: #1a2a42;
+    color: #ffffff;
+    border: 3px solid #000000;
+    border-radius: 8px;
+    padding: 12px 16px;
+    cursor: pointer;
+    box-shadow: 4px 4px 0px rgba(0, 0, 0, 0.85);
+    transition: transform 0.15s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-filtro:hover {
+    background-color: #294369;
+    border-color: #f5d033;
+    transform: translateY(-2px);
+}
+
+.btn-filtro.active {
+    background-color: #f5d033;
+    color: #000000;
+    border-color: #000000;
+}
+
+.paginacion-noticias {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px auto 45px auto;
+    padding: 0 20px;
+}
+
+.btn-pagina {
+    font-family: 'Press Start 2P', cursive, sans-serif;
+    font-size: 0.85rem;
+    background-color: #1a2a42;
+    color: #ffffff;
+    border: 3px solid #000000;
+    border-radius: 8px;
+    padding: 12px 16px;
+    cursor: pointer;
+    box-shadow: 4px 4px 0px rgba(0, 0, 0, 0.85);
+    transition: transform 0.15s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-pagina:hover {
+    background-color: #294369;
+    border-color: #f5d033;
+    transform: translateY(-2px);
+}
+
+.btn-pagina.active {
+    background-color: #e3350d;
+    color: #ffffff;
+    border-color: #f5d033;
+}
+
+
+
+/*GRILLA DE OPENINGS (2x2)*/
+
+.grilla-openings {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px;
+    max-width: 1180px;
+    margin: 0 auto 45px auto;
+    padding: 0 25px;
+    box-sizing: border-box;
+    align-items: start;
+}
+
+.card-opening {
+    background-color: #1a2a42;
+    border: 4px solid #000;
+    border-radius: 14px;
+    box-shadow: 10px 10px 0px rgba(0, 0, 0, 0.85);
+    padding: 22px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.card-opening:hover {
+    transform: translateY(-5px);
+    border-color: #f5d033;
+}
+
+.card-opening.abierta {
+    border-color: #38e54d;
+}
+
+.op-cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+    font-size: 0.62rem;
+}
+
+.op-badge {
+    padding: 6px 10px;
+    border: 2px solid #000;
+    border-radius: 5px;
+    color: #fff;
+    text-transform: uppercase;
+    text-shadow: 1px 1px 0 #000;
+}
+
+.badge-anime {
+    background-color: #e3350d;
+}
+
+.badge-peli {
+    background-color: #3b4cca;
+}
+
+.op-anio {
+    color: #f5d033;
+    text-shadow: 2px 2px 0 #000;
+}
+
+.op-imagen-box {
+    position: relative;
+    width: 100%;
+    height: 220px;
+    background: radial-gradient(circle, rgba(255, 222, 0, 0.18) 0%, rgba(17, 28, 46, 0.95) 85%);
+    border: 3px solid #000;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.op-imagen-box img {
+    width: 175px;
+    height: 175px;
+    object-fit: contain;
+    transition: transform 0.25s ease;
+}
+
+.card-opening:hover .op-imagen-box img {
+    transform: scale(1.08);
+}
+
+.op-indicador {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    background-color: rgba(0, 0, 0, 0.85);
+    color: #f5d033;
+    font-size: 0.55rem;
+    padding: 6px 10px;
+    border: 2px solid #f5d033;
+    border-radius: 5px;
+}
+
+.op-titulo {
+    color: #ffffff;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    text-align: center;
+    margin: 18px 0 6px 0;
+    text-shadow: 2px 2px 0 #000;
+}
+
+
+
+/* Menú desplegable debajo de la tarjeta */
+
+
+.opening-detalle {
+    display: none;
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 3px dashed rgba(255, 255, 255, 0.25);
+    animation: desplegarOp 0.25s ease-out;
+}
+
+.card-opening.abierta .opening-detalle {
+    display: block;
+}
+
+@keyframes desplegarOp {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.op-lista-datos {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 18px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.op-lista-datos li {
+    background-color: #111c2e;
+    border: 2px solid #000;
+    border-radius: 6px;
+    padding: 10px 12px;
+    font-size: 0.62rem;
+    line-height: 1.6;
+    color: #e2e8f0;
+}
+
+.op-lista-datos li strong {
+    color: #f5d033;
+}
+
+.btn-youtube-op {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    background-color: #ff0000;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.72rem;
+    padding: 14px 12px;
+    border: 3px solid #000;
+    border-radius: 8px;
+    box-shadow: 4px 4px 0 #000;
+    text-shadow: 2px 2px 0 #000;
+    transition: background-color 0.15s, transform 0.1s;
+}
+
+.btn-youtube-op:hover {
+    background-color: #cc0000;
+}
+
+.btn-youtube-op:active {
+    transform: translate(3px, 3px);
+    box-shadow: 1px 1px 0 #000;
+}
+
+@media (max-width: 850px) {
+    .presentacion-openings {
+        padding-top: 150px;
+    }
+
+    .grilla-openings {
+        grid-template-columns: 1fr;
+    }
+}
+
+.footer-roms {
+    text-align: center;
+    padding: 15px;
+    background-color: rgba(0, 0, 0, 0.85);
+    color: #ffffff;
+    width: 100%;
+    margin-top: 40px;
+}
+
+.footer-roms p {
+    margin: 0;
+    font-size: 0.95rem;
+}

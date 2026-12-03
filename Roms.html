@@ -2,31 +2,76 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Pokédex - Guía Pokémon</title>
-    <link rel="stylesheet" href="Estilos.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROMs - Guía Pokémon</title>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="General.css">
+    <link rel="stylesheet" href="Roms.css">
     <link rel="icon" href="Imagenes/Icono2.png" type="image/png">
+    <script src="charmander.js"></script>
 </head>
 
-<body class="pokedex-page">
+<body class="Roms-page">
 
     <header class="navbar">
         <div class="logo">Guía Pokémon</div>
         <nav class="menu-links">
-            <a href="Index.html">Inicio</a>
-            <a href="Pokedex.html" class="active">Pokédex</a>
-            <a href="Canciones.html"class="active">Openings</a>
-            <a href="Roms.html"class="active">ROMs</a>
-            <a href="Contacto.html">Contacto</a>
+            <ul>
+                <li><a href="Index.html">Inicio</a></li>
+                <li><a href="Pokedex.html">Pokédex</a></li>
+                <li><a href="Canciones.html">Openings</a></li>
+                <li><a href="Roms.html">ROMs</a></li>
+                <li><a href="Contacto.html">Contacto</a></li>
+            </ul>
         </nav>
     </header>
 
-    <main>
-        <h1>Parece que aún estamos en desarrollo de la seccion</h1> 
+    <main class="roms-contenedor">
+        <h1>Zona de ROMs Pokémon</h1>
+
+  
+        <section class="caja-emuladores">
+            <div class="caratula-emuladores">
+                <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/479.png" alt="Rotom - Emuladores Pokémon">
+            </div>
+            <div class="info-emuladores">
+                <h2>Emuladores Recomendados para PC</h2>
+                <p>Para jugar las entregas más recientes de Nintendo 3DS y Nintendo Switch en tu computadora, descargá los emuladores oficiales:</p>
+                <div class="botones-emuladores">
+                    <a href="https://azahar-emu.org/" target="_blank" rel="noopener noreferrer" class="btn-emulador btn-azahar">
+                        Ir a Azahar (3DS)
+                    </a>
+                    <a href="https://eden-emu.dev/" target="_blank" rel="noopener noreferrer" class="btn-emulador btn-eden">
+                        Página Oficial de Eden (Switch)
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        >
+        <section id="grilla-cartuchos" class="grilla-cartuchos">
+         
+        </section>
+
         
-        <div class="mantenimiento">
-            <img src="Imagenes/Pikachu en mantenimiento.jpg" width= "25%" alt="Pikachu en mantenimiento">
-        </div>
+        <section id="detalle-juego" class="detalle-juego">
+            <h2 id="detalle-nombre">Seleccioná un cartucho de la grilla</h2>
+            <p id="detalle-anio">Hacé clic sobre cualquier juego para ver su año de lanzamiento y enlace de descarga.</p>
+            <a id="detalle-link" href="https://r-roms.github.io/Populars/pokemon" target="_blank" rel="noopener noreferrer" class="btn-descarga oculto">
+                Descargar ROM para PC
+            </a>
+        </section>
+
+       
+        <nav id="paginacion" class="paginacion" aria-label="Páginas de cartuchos">
+         
+        </nav>
     </main>
 
+    <footer class="footer-roms">
+        <p>© 2026 Guía Pokémon - Proyecto Front-End</p>
+    </footer>
+
+    <script src="roms.js"></script>
 </body>
 </html>

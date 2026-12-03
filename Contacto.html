@@ -2,31 +2,94 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Pokédex - Guía Pokémon</title>
-    <link rel="stylesheet" href="Estilos.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Guía Pokémon</title>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="General.css">
+    <link rel="stylesheet" href="contacto.css">
     <link rel="icon" href="Imagenes/Icono2.png" type="image/png">
+    <script src="charmander.js"></script>
 </head>
 
-<body class="pokedex-page">
+<body class="Contacto-page">
 
     <header class="navbar">
         <div class="logo">Guía Pokémon</div>
         <nav class="menu-links">
-            <a href="Index.html">Inicio</a>
-            <a href="Pokedex.html" class="active">Pokédex</a>
-            <a href="Canciones.html"class="active">Openings</a>
-            <a href="Roms.html"class="active">ROMs</a>
-            <a href="Contacto.html" class="active">Contacto</a>
+            <ul>
+                <li><a href="Index.html">Inicio</a></li>
+                <li><a href="Pokedex.html">Pokédex</a></li>
+                <li><a href="Canciones.html">Openings</a></li>
+                <li><a href="Roms.html">ROMs</a></li>
+                <li><a href="Contacto.html">Contacto</a></li>
+            </ul>
         </nav>
     </header>
 
-    <main>
-        <h1>Parece que aún estamos en desarrollo de la seccion</h1> 
-        
-        <div class="mantenimiento">
-            <img src="Imagenes/Pikachu en mantenimiento.jpg" width= "25%" alt="Pikachu en mantenimiento">
-        </div>
+    <main class="contacto-contenedor">
+
+       
+        <section class="cuadro-dialogo">
+            <span class="etiqueta-npc">PROF. OAK DICE:</span>
+            <h1>¿Observaste un error o querés proponer mejoras a la página? ¡Contactanos!</h1>
+            <p>Si encontraste algún dato desactualizado en la Pokédex, un link caído o tenés ideas para sumar a la guía, dejanos tu mensaje abajo.</p>
+            <span class="flecha-dialogo" aria-hidden="true">▼</span>
+        </section>
+
+       
+        <section class="caja-formulario">
+            <div class="barra-pokedex">
+                <span class="luz-grande"></span>
+                <span class="luz-chica luz-roja"></span>
+                <span class="luz-chica luz-amarilla"></span>
+                <span class="luz-chica luz-verde"></span>
+                <span class="titulo-terminal">SISTEMA DE MENSAJES - PC DE BILL</span>
+            </div>
+
+         
+            <form action="https://formspree.io/f/TU_CODIGO_FORMSPREE" method="POST" class="form-pokemon">
+                
+                <div class="campo-grupo">
+                    <label for="nombre">Nombre del Entrenador:</label>
+                    <input 
+                        type="text" 
+                        id="nombre" 
+                        name="nombre" 
+                        placeholder="Ej: Red / Ash Ketchum" 
+                        required>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="email">Correo Electrónico:</label>
+                    <input 
+                        type="email" 
+                        id="email" 
+                        name="email" 
+                        placeholder="entrenador@pueblopaleta.com" 
+                        required>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="mensaje">Mensaje, reporte o sugerencia:</label>
+                    <textarea 
+                        id="mensaje" 
+                        name="mensaje" 
+                        rows="5" 
+                        placeholder="Contanos qué error encontraste o qué mejora te gustaría ver..." 
+                        required></textarea>
+                </div>
+
+                <button type="submit" class="btn-enviar">
+                    ▶ Enviar Mensaje
+                </button>
+            </form>
+        </section>
+
     </main>
+
+    <footer class="footer-roms">
+        <p>© 2026 Guía Pokémon - Proyecto Front-End</p>
+    </footer>
 
 </body>
 </html>

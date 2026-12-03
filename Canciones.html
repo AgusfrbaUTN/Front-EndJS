@@ -2,31 +2,55 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Pokédex - Guía Pokémon</title>
-    <link rel="stylesheet" href="Estilos.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Openings - Guía Pokémon</title>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="General.css">
+    <link rel="stylesheet" href="canciones.css">
     <link rel="icon" href="Imagenes/Icono2.png" type="image/png">
 </head>
 
-<body class="pokedex-page">
+<body class="Canciones-page">
 
+  
     <header class="navbar">
         <div class="logo">Guía Pokémon</div>
         <nav class="menu-links">
-            <a href="Index.html">Inicio</a>
-            <a href="Pokedex.html" class="active">Pokédex</a>
-            <a href="Canciones.html"class="active">Openings</a>
-            <a href="Roms.html">ROMs</a>
-            <a href="Contacto.html">Contacto</a>
+            <ul>
+                <li><a href="Index.html">Inicio</a></li>
+                <li><a href="Pokedex.html">Pokédex</a></li>
+                <li><a href="Canciones.html">Openings</a></li>
+                <li><a href="Roms.html">ROMs</a></li>
+                <li><a href="Contacto.html">Contacto</a></li>
+            </ul>
         </nav>
     </header>
 
     <main>
-        <h1>Parece que aún estamos en desarrollo de la seccion</h1> 
+   
+        <section class="presentacion-openings">
+            <h1 class="titulo-openings">Acá encontrarás todo lo que buscas</h1>
+            <p class="subtitulo-openings">Del más actual de 2026 hasta los clásicos de 1997 (Anime y Películas)</p>
+        </section>
+
         
-        <div class="mantenimiento">
-            <img src="Imagenes/Pikachu en mantenimiento.jpg" width= "25%" alt="Pikachu en mantenimiento">
+        <div class="filtros-noticias" id="filtros-openings">
+            <button type="button" class="btn-filtro active" data-tipo="Todos">Todos</button>
+            <button type="button" class="btn-filtro" data-tipo="Anime">Anime</button>
+            <button type="button" class="btn-filtro" data-tipo="Película">Películas</button>
         </div>
+
+        <section class="grilla-openings" id="grilla-openings"></section>
+
+   
+        <nav class="paginacion-noticias" id="paginacion-openings" aria-label="Páginas de openings"></nav>
     </main>
 
+    <footer class="footer-roms">
+        <p>© 2026 Guía Pokémon - Proyecto Front-End</p>
+    </footer>
+
+    <script src="canciones.js"></script>
+    <script src="charmander.js"></script>
 </body>
 </html>
